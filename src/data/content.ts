@@ -51,8 +51,8 @@ export const about = {
     { k: 'Company', v: 'Aiila Innovations Pvt Ltd' },
     { k: 'Base', v: 'Hyderabad, India' },
     { k: 'Degree', v: 'B.Tech, Mechanical Engineering' },
-    { k: 'Languages', v: 'Telugu, English (B2), Hindi, German (A1)' },
-    { k: 'Next goal', v: "Master's degree in Germany" },
+    { k: 'Languages', v: 'Telugu, English (B2), Hindi, German (B2)' },
+    { k: 'Next goal', v: "Senior Design Engineer" },
   ],
   interests: [
     'CAD Modeling',
@@ -397,7 +397,7 @@ export const publications = [
   {
     id: 'ijedr',
     title: 'Design and Development of an ESP32-Based Autonomous Fire-Fighting Robot with Multi-Axis Nozzle Control',
-    authors: ['Jakkireddy Satish Reddy', 'Bojja Vyshnavi', 'Narenpati Chaitanya'],
+    authors: ['Jakkireddy Satish Reddy'],
     journal: 'International Journal of Engineering Development and Research',
     year: '2026',
     volume: 'Volume 14, Issue 3',
