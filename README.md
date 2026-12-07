@@ -13,4 +13,6 @@ npm run preview  # serve the build
 - Theme colours are CSS variables at the top of `src/index.css`.
 - 3D scenes are procedural (no model files) in `src/components/three/` and load as one lazy chunk.
 - Downloadable PDFs and the portrait are in `public/`.
-- Before deploying, set absolute URLs for `og:image` / `twitter:image` in `index.html`.
+- Deploys to GitHub Pages on every push to `main` (`.github/workflows/deploy.yml`): https://anandjonnadula.github.io/Satish_portfolio/
+- The workflow sets `BASE_PATH` to `/<repo>/`; other hosts serving from the domain root need no setting.
+- If the site URL changes, update the canonical, `og:url`, `og:image` and `twitter:image` URLs in `index.html`.
