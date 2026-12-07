@@ -163,8 +163,8 @@ export default function Contact() {
               <a href={profile.phoneHref} className="btn">
                 <Phone size={15} aria-hidden /> Call
               </a>
-              <a href={profile.cvFile} target="_blank" rel="noopener noreferrer" className="btn">
-                <Download size={15} aria-hidden /> Resume
+              <a href={profile.cvFile} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+                <Download size={15} aria-hidden /> Download CV
               </a>
             </div>
           </Reveal>
