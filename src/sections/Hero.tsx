@@ -81,8 +81,8 @@ export default function Hero() {
             <a href="#projects" className="btn btn-primary">
               Explore My Work <ArrowDownRight size={16} aria-hidden />
             </a>
-            <a href={profile.resumeFile} download className="btn">
-              <Download size={15} aria-hidden /> Download Resume
+            <a href={profile.resumeFile} target="_blank" rel="noopener noreferrer" className="btn">
+              <Download size={15} aria-hidden /> Resume
             </a>
             <a href="#contact" className="btn">
               <Mail size={15} aria-hidden /> Contact Me

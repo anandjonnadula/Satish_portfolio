@@ -18,7 +18,7 @@ export const profile = {
   linkedinLabel: 'linkedin.com/in/jakkireddy-satishreddy',
   linkedin: 'https://www.linkedin.com/in/jakkireddy-satishreddy',
   location: 'Hyderabad, India',
-  resumeFile: import.meta.env.BASE_URL + 'Jakkireddy_Satish_Reddy_Resume.pdf',
+  resumeFile: import.meta.env.BASE_URL + 'Jakkireddy_Satish_Reddy_CV.pdf',
   cvFile: import.meta.env.BASE_URL + 'Jakkireddy_Satish_Reddy_CV.pdf',
   photo: import.meta.env.BASE_URL + 'satish-reddy.png',
 }
